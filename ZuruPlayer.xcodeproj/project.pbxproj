@@ -7,19 +7,32 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		211F54A527B64A5E0038A94C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 211F54A427B64A5E0038A94C /* AppDelegate.swift */; };
 		211F54A727B64A5E0038A94C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 211F54A627B64A5E0038A94C /* ViewController.swift */; };
 		211F54A927B64A5F0038A94C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 211F54A827B64A5F0038A94C /* Assets.xcassets */; };
 		211F54AC27B64A600038A94C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 211F54AA27B64A600038A94C /* Main.storyboard */; };
+		211F54B427B64B8F0038A94C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 211F54B327B64B8F0038A94C /* AppDelegate.swift */; };
+		211F54B627B64BA30038A94C /* VideoPlayerController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 211F54B527B64BA30038A94C /* VideoPlayerController.xib */; };
+		211F54B827B64BA80038A94C /* VideoPlayerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 211F54B727B64BA80038A94C /* VideoPlayerController.swift */; };
+		211F54BA27B64E8F0038A94C /* AppDelegate2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 211F54B927B64E8F0038A94C /* AppDelegate2.swift */; };
+		211F54BC27B64F720038A94C /* PopoverResize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 211F54BB27B64F720038A94C /* PopoverResize.swift */; };
+		211F54BF27B64FE00038A94C /* AVKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 211F54BE27B64FE00038A94C /* AVKit.framework */; };
+		211F54C127B662C70038A94C /* sample.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 211F54C027B6555E0038A94C /* sample.mp4 */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		211F54A127B64A5E0038A94C /* ZuruPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZuruPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		211F54A427B64A5E0038A94C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		211F54A627B64A5E0038A94C /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		211F54A827B64A5F0038A94C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		211F54AB27B64A600038A94C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		211F54AD27B64A600038A94C /* ZuruPlayer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ZuruPlayer.entitlements; sourceTree = "<group>"; };
+		211F54B327B64B8F0038A94C /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = ../../TinyPlayer/TinyPlayer/AppDelegate.swift; sourceTree = "<group>"; };
+		211F54B527B64BA30038A94C /* VideoPlayerController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = VideoPlayerController.xib; sourceTree = "<group>"; };
+		211F54B727B64BA80038A94C /* VideoPlayerController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = VideoPlayerController.swift; sourceTree = "<group>"; };
+		211F54B927B64E8F0038A94C /* AppDelegate2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate2.swift; sourceTree = "<group>"; };
+		211F54BB27B64F720038A94C /* PopoverResize.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PopoverResize.swift; sourceTree = "<group>"; };
+		211F54BE27B64FE00038A94C /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = System/Library/Frameworks/AVKit.framework; sourceTree = SDKROOT; };
+		211F54C027B6555E0038A94C /* sample.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = sample.mp4; sourceTree = "<group>"; };
+		211F54C227B663160038A94C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -27,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				211F54BF27B64FE00038A94C /* AVKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -38,6 +52,7 @@
 			children = (
 				211F54A327B64A5E0038A94C /* ZuruPlayer */,
 				211F54A227B64A5E0038A94C /* Products */,
+				211F54BD27B64FDF0038A94C /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -52,13 +67,27 @@
 		211F54A327B64A5E0038A94C /* ZuruPlayer */ = {
 			isa = PBXGroup;
 			children = (
-				211F54A427B64A5E0038A94C /* AppDelegate.swift */,
+				211F54C227B663160038A94C /* Info.plist */,
+				211F54B327B64B8F0038A94C /* AppDelegate.swift */,
+				211F54B927B64E8F0038A94C /* AppDelegate2.swift */,
+				211F54BB27B64F720038A94C /* PopoverResize.swift */,
 				211F54A627B64A5E0038A94C /* ViewController.swift */,
+				211F54B727B64BA80038A94C /* VideoPlayerController.swift */,
+				211F54B527B64BA30038A94C /* VideoPlayerController.xib */,
+				211F54C027B6555E0038A94C /* sample.mp4 */,
 				211F54A827B64A5F0038A94C /* Assets.xcassets */,
 				211F54AA27B64A600038A94C /* Main.storyboard */,
 				211F54AD27B64A600038A94C /* ZuruPlayer.entitlements */,
 			);
 			path = ZuruPlayer;
+			sourceTree = "<group>";
+		};
+		211F54BD27B64FDF0038A94C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				211F54BE27B64FE00038A94C /* AVKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,8 +148,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				211F54B627B64BA30038A94C /* VideoPlayerController.xib in Resources */,
 				211F54A927B64A5F0038A94C /* Assets.xcassets in Resources */,
 				211F54AC27B64A600038A94C /* Main.storyboard in Resources */,
+				211F54C127B662C70038A94C /* sample.mp4 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -131,8 +162,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				211F54B827B64BA80038A94C /* VideoPlayerController.swift in Sources */,
+				211F54B427B64B8F0038A94C /* AppDelegate.swift in Sources */,
+				211F54BC27B64F720038A94C /* PopoverResize.swift in Sources */,
 				211F54A727B64A5E0038A94C /* ViewController.swift in Sources */,
-				211F54A527B64A5E0038A94C /* AppDelegate.swift in Sources */,
+				211F54BA27B64E8F0038A94C /* AppDelegate2.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -277,6 +311,8 @@
 				DEVELOPMENT_TEAM = FW8567YA4Q;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZuruPlayer/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -304,6 +340,8 @@
 				DEVELOPMENT_TEAM = FW8567YA4Q;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ZuruPlayer/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
